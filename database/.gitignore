@@ -1,0 +1,9 @@
+*.sqlite*
+/node_modules
+/vendor
+/.env
+/public/storage
+/storage/*.key
+.env.backup
+.idea
+.vscode
